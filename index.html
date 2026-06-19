@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Column Grid App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Multi-Column Grid App</h1>
+
+    <!-- Controls -->
+    <div id="controls">
+
+        <button onclick="addColumn()">+</button>
+
+        <button onclick="removeColumn()">-</button>
+
+        <input
+            type="number"
+            id="columnCount"
+            placeholder="Set columns"
+            min="1"
+        >
+
+        <button onclick="setColumns()">Set</button>
+
+        <br><br>
+
+        <input
+            type="text"
+            id="orderInput"
+            placeholder="e.g. 3 1 2"
+        >
+
+        <button onclick="reorderColumns()">Reorder</button>
+
+    </div>
+
+    <!-- Edit Section -->
+    <div id="editor" style="display:none;">
+
+        <h3>Edit Column</h3>
+
+        <input
+            type="text"
+            id="titleInput"
+            placeholder="Column Title"
+        >
+
+        <input
+            type="color"
+            id="colorInput"
+        >
+
+        <button onclick="saveColumn()">Save</button>
+
+    </div>
+
+    <hr>
+
+    <!-- Grid Container -->
+    <div id="grid"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
